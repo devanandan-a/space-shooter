@@ -1,0 +1,4 @@
+.venv/
+.vscode/ggit status
+__pycache__/
+*.pyc
